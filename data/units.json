@@ -1,0 +1,123 @@
+{
+  "_readme": "One entry per unit type, in the order they appear on the site. To add a type, copy an entry and change it; to remove one, delete it or set \"hidden\": true. Photos are names in assets/img (without the -960.webp ending). Rates show only when site.json has showRates: true. Then run: python tools/build.py",
+  "units": [
+    {
+      "slug": "studio",
+      "name": "Studio Deluxe",
+      "kicker": "For two or three",
+      "summary": "One bright, open room with a bed, a sofa, a dining table and a kitchenette, plus a balcony of your own.",
+      "intro": [
+        "The Studio Deluxe keeps everything in one easy, open room: sleep, sit, cook and eat without walls in between. It suits couples, solo travellers and small families on a short stay.",
+        "Step out to the balcony in the morning for coffee and a green view over the community."
+      ],
+      "guests": 3,
+      "bedrooms": "Studio",
+      "beds": 1,
+      "baths": 1,
+      "balcony": true,
+      "bedSize": "[BED SIZE TBC]",
+      "rateFrom": "[RATE TBC]",
+      "features": ["Open-plan room", "Private balcony", "Kitchenette"],
+      "airbnb": "https://www.airbnb.com/rooms/1399874955582038740",
+      "rating": { "value": 4.93, "count": 15 },
+      "badge": "",
+      "photos": [
+        { "src": "studio-living", "alt": "Studio Deluxe: bed with folded towels, grey sofa and cushions in the open-plan room" },
+        { "src": "studio-bed", "alt": "Studio Deluxe: bed, sofa and TV in one bright room with long curtains" },
+        { "src": "studio-kitchen", "alt": "Studio Deluxe: kitchenette, dining table and the living area beyond" },
+        { "src": "studio-dining", "alt": "Studio Deluxe: dining table set with plates and folded napkins" },
+        { "src": "studio-balcony", "alt": "Studio Deluxe: balcony railing looking over trees and the road" },
+        { "src": "studio-bath", "alt": "Studio Deluxe: bathroom with glass shower, toilet and dark grey tiles" }
+      ]
+    },
+    {
+      "slug": "one-bedroom",
+      "name": "One-Bedroom with Balcony",
+      "kicker": "For couples and small families",
+      "summary": "A separate bedroom, a living room with a smart TV, a full dining set and a balcony looking over the greenery.",
+      "intro": [
+        "A proper one-bedroom: close the bedroom door and the living room is still free for a movie or a late call home. Our best-loved layout, and an Airbnb Guest Favorite.",
+        "The balcony looks out over trees and low rooftops towards the hills."
+      ],
+      "guests": 3,
+      "bedrooms": 1,
+      "beds": 1,
+      "baths": 1,
+      "balcony": true,
+      "bedSize": "[BED SIZE TBC]",
+      "rateFrom": "[RATE TBC]",
+      "features": ["Separate bedroom", "Balcony view", "Smart TV lounge"],
+      "airbnb": "https://www.airbnb.com/rooms/914965264204792862",
+      "rating": { "value": 4.83, "count": 35 },
+      "badge": "Airbnb Guest Favorite",
+      "photos": [
+        { "src": "onebed-living", "alt": "One-Bedroom: grey sofa, smart TV and the dining table by the kitchen" },
+        { "src": "onebed-bedroom", "alt": "One-Bedroom: bed with towel swans and a palm-leaf print above" },
+        { "src": "onebed-dining", "alt": "One-Bedroom: dining set with the bedroom and living area behind" },
+        { "src": "onebed-kitchen", "alt": "One-Bedroom: kitchen with sink, rice cooker, kettle and induction cooker" },
+        { "src": "onebed-balcony", "alt": "One-Bedroom: balcony view over trees and rooftops under a blue sky" },
+        { "src": "onebed-bath", "alt": "One-Bedroom: shower with glass screen and grey tiles" }
+      ]
+    },
+    {
+      "slug": "twin",
+      "name": "Twin-Bed One-Bedroom",
+      "kicker": "For groups of up to five",
+      "summary": "Two beds in one large room, a dining table for the whole group and a balcony over the pool and gardens.",
+      "intro": [
+        "Built for friends and families who would rather stay together: two beds side by side in one generous room, with space to spread out.",
+        "From the balcony you look over the pool, the gardens and the trees beyond."
+      ],
+      "guests": 5,
+      "bedrooms": 1,
+      "beds": 2,
+      "baths": 1,
+      "balcony": true,
+      "bedSize": "[BED SIZE TBC]",
+      "rateFrom": "[RATE TBC]",
+      "features": ["Sleeps five", "Two beds", "Pool and garden view"],
+      "airbnb": "https://www.airbnb.com/rooms/922294367295545038",
+      "rating": { "value": 4.75, "count": 20 },
+      "badge": "",
+      "photos": [
+        { "src": "twin-bedroom", "alt": "Twin-Bed unit: two beds side by side with a coffee table and long curtains" },
+        { "src": "twin-dining", "alt": "Twin-Bed unit: dining table under brass pendant lights, beds behind" },
+        { "src": "twin-living", "alt": "Twin-Bed unit: bed, smart TV and fan by the balcony door" },
+        { "src": "twin-kitchen", "alt": "Twin-Bed unit: kitchenette and the bathroom door" },
+        { "src": "twin-balcony", "alt": "Twin-Bed unit: balcony with a small table, looking over trees" },
+        { "src": "twin-bath", "alt": "Twin-Bed unit: bathroom with an arched mirror and towel rack" }
+      ]
+    },
+    {
+      "slug": "two-bedroom",
+      "name": "Two-Bedroom",
+      "kicker": "For families and barkadas",
+      "summary": "Two bedrooms, three beds, a living room with a smart TV, a full kitchen and dining table, and a balcony.",
+      "intro": [
+        "Room for everyone: a main bedroom, a second bedroom with a bunk bed for the kids, and a living room in between for slow mornings together.",
+        "Cook a family dinner in the kitchen, then take the conversation out to the balcony."
+      ],
+      "guests": 5,
+      "guestsNote": "Some units sleep 6",
+      "bedrooms": 2,
+      "beds": 3,
+      "baths": 1,
+      "balcony": true,
+      "bedSize": "[BED SIZE TBC]",
+      "rateFrom": "[RATE TBC]",
+      "features": ["Two bedrooms", "Bunk bed for kids", "Balcony"],
+      "airbnb": "https://www.airbnb.com/rooms/895391446651746518",
+      "rating": { "value": 4.9, "count": 29 },
+      "badge": "",
+      "photos": [
+        { "src": "twobed-living", "alt": "Two-Bedroom: living room with grey sofa, smart TV and wood-slat wall" },
+        { "src": "fb-twobed-living", "alt": "Two-Bedroom: living and dining area with soft daylight" },
+        { "src": "twobed-bedroom1", "alt": "Two-Bedroom: main bedroom with grey curtains and wall art" },
+        { "src": "twobed-bedroom2", "alt": "Two-Bedroom: second bedroom with a wooden bunk bed" },
+        { "src": "twobed-dining", "alt": "Two-Bedroom: glass dining table set with bowls and flowers" },
+        { "src": "twobed-kitchen", "alt": "Two-Bedroom: kitchen with induction cooker and fridge" },
+        { "src": "twobed-balcony", "alt": "Two-Bedroom: balcony with folding table and chairs" }
+      ]
+    }
+  ]
+}

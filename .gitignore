@@ -1,0 +1,8 @@
+# Untouched source material (very large, and the owner's raw files): kept locally only
+assets/originals/
+# Research notes and scraped data: internal, not for a public repository
+research/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

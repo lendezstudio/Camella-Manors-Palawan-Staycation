@@ -1,0 +1,37 @@
+{
+  "_readme": "Site-wide settings. Edit, then run: python tools/build.py. Anything in [BRACKETS] still needs the owner's confirmation.",
+  "name": "Palawan Staycation",
+  "locationLine": "at Camella Manors Verdant · Puerto Princesa",
+  "managedBy": "Managed by Desert Eagles Property Management",
+  "baseUrl": "https://lendezstudio.github.io/Camella-Manors-Palawan-Staycation/",
+  "address": {
+    "street": "Camella Manors Verdant, Gabinete Road",
+    "locality": "Brgy. Bancao-Bancao, Puerto Princesa City",
+    "region": "Palawan",
+    "postalCode": "5300",
+    "country": "PH"
+  },
+  "contact": {
+    "whatsapp": "639195363276",
+    "whatsappDisplay": "+63 919 536 3276",
+    "phone": "+639270262982",
+    "phoneDisplay": "0927 026 2982",
+    "email": "deserteagles.palawan@gmail.com"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/PalawanStayCation",
+    "instagram": "https://www.instagram.com/palawanstaycation/",
+    "airbnb": "https://www.airbnb.com/users/show/515625031",
+    "threads": "",
+    "pinterest": ""
+  },
+  "rating": { "value": 4.69, "count": 206, "source": "Airbnb host rating" },
+  "showRates": false,
+  "promo": {
+    "show": true,
+    "text": "December offer: 20% off stays from 20 December 2026 to 1 January 2027.",
+    "cta": "Ask about dates",
+    "endsAfter": "2027-01-01T23:59:59+08:00"
+  },
+  "lendez": { "label": "Designed by Lendez Studio", "url": "https://lendezstudio.com" }
+}
