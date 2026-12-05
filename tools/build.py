@@ -364,6 +364,10 @@ def hero_video(r):
 </div>'''
 
 
+# Large tiles in the 4-column gallery: 2 big (4 cells each) + 16 small = 24 cells = 6 full rows
+GALLERY_BIG = {'grounds-pool'}
+
+
 # ---------- pages ----------
 def build_home():
     r = ''
@@ -378,11 +382,11 @@ def build_home():
     for g in C.GALLERY:
         if g[0] == 'video':
             _, base, alt = g
-            gal.append(f'''<button class="gallery__item" type="button" data-video="assets/video/{base}.mp4" data-webm="assets/video/{base}.webm" data-poster="assets/video/{base}-poster.webp" data-alt="{e(alt)}" aria-label="Play video: {e(alt)}">
+            gal.append(f'''<button class="gallery__item gallery__item--big" type="button" data-video="assets/video/{base}.mp4" data-webm="assets/video/{base}.webm" data-poster="assets/video/{base}-poster.webp" data-alt="{e(alt)}" aria-label="Play video: {e(alt)}">
 <img src="assets/video/{base}-poster.webp" width="720" height="720" alt="{e(alt)}" loading="lazy" decoding="async"><span class="gallery__play"><span>{icon('play')}</span></span></button>''')
         else:
             s, alt = g
-            gal.append(f'<button class="gallery__item" type="button" data-full="{full_of(s, r)}" data-alt="{e(alt)}" aria-label="Open photo: {e(alt)}">{img(s, alt, r, "(min-width: 1200px) 290px, (min-width: 600px) 33vw, 50vw", prefer=560)}</button>')
+            gal.append(f'<button class="gallery__item{" gallery__item--big" if s in GALLERY_BIG else ""}" type="button" data-full="{full_of(s, r)}" data-alt="{e(alt)}" aria-label="Open photo: {e(alt)}">{img(s, alt, r, "(min-width: 1200px) 580px, (min-width: 600px) 33vw, 50vw", prefer=960 if s in GALLERY_BIG else 560)}</button>')
     explore = ''.join(f'''<a class="explore-card reveal" href="journal/{a['slug']}.html">
 <div class="explore-card__img">{img(a['image'], a['image_alt'], r, "(min-width: 900px) 280px, (min-width: 600px) 50vw, 100vw")}</div>
 <span class="explore-card__meta">{e(a['category'])} · {a['read']} min read</span><h3>{e(a['title'])}</h3><p>{e(a['dek'])}</p></a>''' for a in C.ARTICLES)
